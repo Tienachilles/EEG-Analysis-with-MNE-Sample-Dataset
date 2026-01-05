@@ -1,0 +1,35 @@
+# --- Python cơ bản ---
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# --- Môi trường ảo (Virtual Env) ---
+venv/
+env/
+.env
+
+# --- Dữ liệu EEG (QUAN TRỌNG - Chặn file nặng) ---
+# Chặn thư mục chứa data MNE tự tải về
+mne_data/
+~/mne_data/
+
+# Chặn các file dữ liệu nặng cụ thể
+*.fif
+*.fif.gz
+*.edf
+*.bdf
+*.set
+*.fdt
+*.vhdr
+*.vmrk
+*.eeg
+
+# Chặn thư mục data do nhóm tự tạo
+data/
+datasets/
+
+# --- Các file cấu hình hệ thống/IDE ---
+.DS_Store
+.vscode/
+.idea/
